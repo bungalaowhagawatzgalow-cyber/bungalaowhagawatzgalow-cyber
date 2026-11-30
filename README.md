@@ -17,7 +17,7 @@ I'm learning software development by building applications, experimenting with d
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-64FFDA?style=flat&logo=pycharm&logoColor=black)
+![VSCodium](https://img.shields.io/badge/VSCodium-007ACC?style=flat&logo=VSCodium&logoColor=white)   
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat&logo=godotengine&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-21262D?style=flat&logo=linux&logoColor=white)
 
